@@ -1,5 +1,3 @@
-
-
 const calcularIva = (precioSinIVa)=>{
     return precioSinIVa *1.21
 }
